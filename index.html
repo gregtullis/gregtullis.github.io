@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gregory Tullis, Editor</title>
+  <meta name="description" content="Gregory Tullis is a videographer and editor in American Fork, Utah. Campus films for Utah Valley University, plus personal work.">
+  <meta name="theme-color" content="#100f0d">
+  <meta property="og:title" content="Gregory Tullis, Editor">
+  <meta property="og:description" content="Campus films for Utah Valley University, and personal work. Editor and videographer in American Fork, Utah.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gregtullis.github.io/">
+  <meta property="og:image" content="https://gregtullis.github.io/posters/working-parents.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23100f0d'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Georgia' font-size='13' fill='%23f3efe6'%3EGT%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to films</a>
+  <header class="top">
+    <a class="brand" href="#top">Gregory Tullis</a>
+    <nav aria-label="Page">
+      <a href="#work">Work</a>
+      <a href="#personal">Personal</a>
+      <a href="#about">About</a>
+      <a class="mail" href="mailto:tullisgregory@gmail.com">Email</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <p class="role">Editor and videographer</p>
+    <h1>Gregory Tullis</h1>
+    <div class="hero">
+      <div class="intro">
+        <p id="intro"></p>
+        <p class="place">American Fork, Utah</p>
+        <p class="coming" id="coming"></p>
+      </div>
+      <div id="feature"></div>
+    </div>
+    <div id="sections"></div>
+    <section id="about" class="about">
+      <div>
+        <p class="label">About</p>
+        <div id="about-copy"></div>
+      </div>
+      <aside>
+        <p class="label">Contact</p>
+        <a class="email-link" href="mailto:tullisgregory@gmail.com">tullisgregory@gmail.com</a>
+        <p class="place">American Fork, Utah</p>
+        <ul id="tools"></ul>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <span>Gregory Tullis</span>
+    <span id="updated"></span>
+    <a href="mailto:tullisgregory@gmail.com">tullisgregory@gmail.com</a>
+  </footer>
+
+  <dialog id="player">
+    <div class="player-bar">
+      <p id="player-kicker"></p>
+      <button type="button" id="close" autofocus>Close</button>
+    </div>
+    <video id="video" controls playsinline preload="metadata"></video>
+    <div class="player-copy">
+      <h2 id="player-title"></h2>
+      <p id="player-meta"></p>
+      <p id="player-blurb"></p>
+    </div>
+  </dialog>
+
+  <noscript>
+    <p class="noscript">Films on this page need JavaScript to play. Email tullisgregory@gmail.com and Gregory will send a link.</p>
+  </noscript>
+  <script src="site.js" type="module"></script>
+</body>
+</html>

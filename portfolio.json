@@ -1,0 +1,101 @@
+{
+  "name": "Gregory Tullis",
+  "role": "Editor and videographer",
+  "location": "American Fork, Utah",
+  "email": "tullisgregory@gmail.com",
+  "updated": "December 2026",
+  "intro": "I shoot and finish campus video for People and Culture at Utah Valley University. The films below are ready to watch now.",
+  "coming": "New People and Culture films are finishing this week. I will add them here as soon as they are done.",
+  "about": [
+    "I am a videographer and editor in American Fork, Utah. Since May 2026 I have shot and cut campus events, interviews, and website video for People and Culture at Utah Valley University.",
+    "I finish in Premiere Pro, After Effects, Audition, and DaVinci Resolve, and I shoot on a Sony a7 II. I am a UVU student and started in cinematography. At Karl G. Maeser Preparatory School I was nominated as a Sterling Scholar in Computer Technology for filmmaking."
+  ],
+  "tools": [
+    "Adobe Premiere Pro",
+    "Adobe After Effects",
+    "Adobe Audition",
+    "DaVinci Resolve",
+    "Sony a7 II"
+  ],
+  "how_to_add": "Export an H.264 MP4 under 95 MB into videos/, add a 16:9 JPG to posters/, and add an object to the right section. Keep id, poster, and video filenames matched. Then republish.",
+  "sections": [
+    {
+      "id": "work",
+      "label": "UVU and campus",
+      "intro": "Campus films for Utah Valley University.",
+      "films": [
+        {
+          "id": "working-parents",
+          "title": "Working Parents Conference",
+          "seconds": 71,
+          "context": "People and Culture",
+          "blurb": "A short captioned film about the jobs people carry, and the days they need a break.",
+          "poster": "posters/working-parents.jpg",
+          "video": "videos/working-parents.mp4",
+          "featured": true
+        },
+        {
+          "id": "deepfake",
+          "title": "Deepfake Impact Study",
+          "seconds": 310,
+          "context": "Gary R. Herbert Institute",
+          "blurb": "Event film from the Gary R. Herbert Institute for Public Policy, with remarks from Hope Fager of the Emerging Tech Policy Lab.",
+          "poster": "posters/deepfake.jpg",
+          "video": "videos/deepfake.mp4"
+        },
+        {
+          "id": "mentorship",
+          "title": "Mentorship",
+          "seconds": 223,
+          "context": "Website film",
+          "blurb": "A website film from a UVU mentorship gathering, cut between the room and the conversations.",
+          "poster": "posters/mentorship.jpg",
+          "video": "videos/mentorship.mp4"
+        },
+        {
+          "id": "halloween",
+          "title": "Campus Halloween",
+          "seconds": 150,
+          "context": "People and Culture",
+          "blurb": "Event coverage from a campus Halloween gathering.",
+          "poster": "posters/halloween.jpg",
+          "video": "videos/halloween.mp4"
+        }
+      ]
+    },
+    {
+      "id": "personal",
+      "label": "Personal",
+      "intro": "Personal films and event coverage outside the campus job.",
+      "films": [
+        {
+          "id": "final-cut",
+          "title": "Mirror",
+          "seconds": 180,
+          "context": "Personal short",
+          "blurb": "A personal short about hanging a mirror, shot and finished away from campus work.",
+          "poster": "posters/final-cut.jpg",
+          "video": "videos/final-cut.mp4"
+        },
+        {
+          "id": "privacy-panel",
+          "title": "Privacy Panel",
+          "seconds": 258,
+          "context": "Event coverage",
+          "blurb": "A panel on data privacy, with the Utah office of data privacy on the program.",
+          "poster": "posters/privacy-panel.jpg",
+          "video": "videos/privacy-panel.mp4"
+        },
+        {
+          "id": "hackathon",
+          "title": "Chris Bramwell Hackathon",
+          "seconds": 283,
+          "context": "Event coverage",
+          "blurb": "Coverage of a hackathon talk.",
+          "poster": "posters/hackathon.jpg",
+          "video": "videos/hackathon.mp4"
+        }
+      ]
+    }
+  ]
+}
