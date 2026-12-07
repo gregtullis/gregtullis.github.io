@@ -187,15 +187,14 @@ h1 {
   font-size: 1.55rem;
   font-weight: 400;
 }
+.film-wrap { border-top: 1px solid var(--line); padding: 26px 0 18px; }
+.film-wrap:last-child { border-bottom: 1px solid var(--line); }
 .film {
   display: grid;
   grid-template-columns: minmax(220px, 0.9fr) 1.1fr;
   gap: 28px;
   align-items: center;
-  padding: 26px 0;
-  border-top: 1px solid var(--line);
 }
-.film:last-child { border-bottom: 1px solid var(--line); }
 .film h2, .player-copy h2 {
   margin: 4px 0 6px;
   font-family: "Instrument Serif", Georgia, serif;
@@ -286,7 +285,15 @@ dialog::backdrop { background: rgba(6, 5, 4, 0.84); }
   padding: 6px 12px;
   cursor: pointer;
 }
-#video { width: 100%; background: #000; aspect-ratio: 16 / 9; }
+#video, #yt { width: 100%; background: #000; aspect-ratio: 16 / 9; border: 0; }
+#video[hidden], #yt[hidden] { display: none; }
+.article {
+  display: inline-block;
+  margin-top: 10px;
+  color: var(--brass);
+  font-size: 0.92rem;
+}
+.credit { color: var(--ink); }
 .player-copy { padding: 14px 4px 6px; }
 .player-copy h2 { font-size: clamp(1.8rem, 3vw, 2.6rem); }
 #player-meta, #player-blurb { margin: 0 0 8px; color: var(--muted); }

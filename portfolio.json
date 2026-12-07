@@ -4,10 +4,10 @@
   "location": "American Fork, Utah",
   "email": "tullisgregory@gmail.com",
   "updated": "December 2026",
-  "intro": "I shoot and finish campus video for People and Culture at Utah Valley University. The films below are ready to watch now.",
+  "intro": "I shoot and finish long form and short form video for People and Culture at Utah Valley University.",
   "coming": "New People and Culture films are finishing this week. I will add them here as soon as they are done.",
   "about": [
-    "I am a videographer and editor in American Fork, Utah. Since May 2026 I have shot and cut campus events, interviews, and website video for People and Culture at Utah Valley University.",
+    "I am a videographer and editor in American Fork, Utah. I specialize in long form and short form. Since May 2026 I have shot and cut campus events, interviews, and website video for People and Culture at Utah Valley University.",
     "I finish in Premiere Pro, After Effects, Audition, and DaVinci Resolve, and I shoot on a Sony a7 II. I am a UVU student and started in cinematography. At Karl G. Maeser Preparatory School I was nominated as a Sterling Scholar in Computer Technology for filmmaking."
   ],
   "tools": [
@@ -22,78 +22,105 @@
     {
       "id": "work",
       "label": "UVU and campus",
-      "intro": "Campus films for Utah Valley University.",
+      "intro": "Campus films. The credit on each card is the work I did.",
       "films": [
         {
           "id": "working-parents",
           "title": "Working Parents Conference",
           "seconds": 71,
-          "context": "People and Culture",
-          "blurb": "A short captioned film about the jobs people carry, and the days they need a break.",
+          "date": "November 2026",
+          "credit": "Made for the conference",
+          "context": "November 2026",
+          "blurb": "Made to play at the Working Parents Conference at Utah Valley University.",
           "poster": "posters/working-parents.jpg",
           "video": "videos/working-parents.mp4",
           "featured": true
         },
         {
-          "id": "deepfake",
-          "title": "Deepfake Impact Study",
-          "seconds": 310,
-          "context": "Gary R. Herbert Institute",
-          "blurb": "Event film from the Gary R. Herbert Institute for Public Policy, with remarks from Hope Fager of the Emerging Tech Policy Lab.",
-          "poster": "posters/deepfake.jpg",
-          "video": "videos/deepfake.mp4"
-        },
-        {
           "id": "mentorship",
-          "title": "Mentorship",
+          "title": "Mentor Kickoff",
           "seconds": 223,
-          "context": "Website film",
-          "blurb": "A website film from a UVU mentorship gathering, cut between the room and the conversations.",
+          "date": "September 2026",
+          "credit": "Shot, interviewed, and edited",
+          "context": "September 2026",
+          "blurb": "Event video for the UVU Mentor Kickoff. I captured the footage, conducted the interviews, and edited the film.",
           "poster": "posters/mentorship.jpg",
           "video": "videos/mentorship.mp4"
         },
         {
+          "id": "privacy-panel",
+          "title": "Data Governance Summit",
+          "seconds": 258,
+          "date": "2026",
+          "credit": "Recorded and edited",
+          "context": "2026",
+          "blurb": "One interview panel from the UVU Data Governance Summit, on data privacy. I recorded and edited it.",
+          "poster": "posters/privacy-panel.jpg",
+          "video": "videos/privacy-panel.mp4"
+        },
+        {
+          "id": "deepfake",
+          "title": "Deepfake Impact Study",
+          "seconds": 310,
+          "date": "June 2026",
+          "credit": "Event coverage",
+          "context": "June 2026",
+          "blurb": "Filmed in June 2026 at the Gary R. Herbert Institute for Public Policy, including remarks from Hope Fager of the Emerging Tech Policy Lab.",
+          "poster": "posters/deepfake.jpg",
+          "video": "videos/deepfake.mp4"
+        },
+        {
           "id": "halloween",
-          "title": "Campus Halloween",
+          "title": "People and Culture Halloween",
           "seconds": 150,
-          "context": "People and Culture",
-          "blurb": "Event coverage from a campus Halloween gathering.",
+          "date": "2026",
+          "credit": "Filmed and edited",
+          "context": "2026",
+          "blurb": "A People and Culture Halloween film, made for fun. It has not been posted anywhere else. I filmed and edited it.",
           "poster": "posters/halloween.jpg",
           "video": "videos/halloween.mp4"
+        },
+        {
+          "id": "hackathon",
+          "title": "UVU AI Hackathon",
+          "seconds": 283,
+          "date": "July 2026",
+          "credit": "Edited",
+          "context": "July 2026",
+          "blurb": "Chris Bramwell at the awards ceremony for the UVU AI Hackathon. The picture is cropped in tight, so it is softer than the other films.",
+          "poster": "posters/hackathon.jpg",
+          "video": "videos/hackathon.mp4"
+        },
+        {
+          "id": "diffrax",
+          "title": "DIFFRAX Demo",
+          "seconds": 0,
+          "date": "May 2026",
+          "credit": "Demo recording",
+          "context": "May 2026",
+          "blurb": "A demo I recorded of DIFFRAX, a UVU student prototype. It uses a red laser and a custom trained neural network to flag bacterial patterns through the skin. The bench parts cost less than $400.",
+          "poster": "posters/diffrax.jpg",
+          "youtube": "cfhxMcZsAo8",
+          "article": "https://www.techbuzznews.com/carter-wilkes-uvu-2/",
+          "articleLabel": "TechBuzz writeup"
         }
       ]
     },
     {
       "id": "personal",
       "label": "Personal",
-      "intro": "Personal films and event coverage outside the campus job.",
+      "intro": "Class work.",
       "films": [
         {
           "id": "final-cut",
-          "title": "Mirror",
+          "title": "Restoring a Vintage Mirror",
           "seconds": 180,
-          "context": "Personal short",
-          "blurb": "A personal short about hanging a mirror, shot and finished away from campus work.",
+          "date": "Fall 2025",
+          "credit": "Shot and edited",
+          "context": "Fall 2025",
+          "blurb": "A short tutorial for a UVU film class on how to restore a vintage mirror. I shot and edited it for the assignment.",
           "poster": "posters/final-cut.jpg",
           "video": "videos/final-cut.mp4"
-        },
-        {
-          "id": "privacy-panel",
-          "title": "Privacy Panel",
-          "seconds": 258,
-          "context": "Event coverage",
-          "blurb": "A panel on data privacy, with the Utah office of data privacy on the program.",
-          "poster": "posters/privacy-panel.jpg",
-          "video": "videos/privacy-panel.mp4"
-        },
-        {
-          "id": "hackathon",
-          "title": "Chris Bramwell Hackathon",
-          "seconds": 283,
-          "context": "Event coverage",
-          "blurb": "Coverage of a hackathon talk.",
-          "poster": "posters/hackathon.jpg",
-          "video": "videos/hackathon.mp4"
         }
       ]
     }
