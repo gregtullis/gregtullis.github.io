@@ -1,4 +1,4 @@
-const catalog = await fetch("portfolio.json").then((response) => {
+const catalog = await fetch("portfolio.json?v=20261206c").then((response) => {
   if (!response.ok) throw new Error("catalog missing");
   return response.json();
 });
@@ -59,7 +59,7 @@ document.querySelector("#sections").innerHTML = catalog.sections.map((section) =
             <p>${esc(film.blurb)}</p>
           </span>
         </button>
-        ${film.article ? `<a class="article" href="${esc(film.article)}" target="_blank" rel="noopener noreferrer">${esc(film.articleLabel || "Article")}</a>` : ""}
+        ${film.article ? `<a class="article" href="${esc(film.article)}" target="_blank" rel="noopener noreferrer">${esc(film.articleLabel || "Read the article")}</a>` : ""}
       </div>`).join("")}
   </section>`).join("");
 
