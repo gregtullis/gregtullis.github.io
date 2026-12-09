@@ -72,13 +72,13 @@
         {
           "id": "halloween",
           "title": "People and Culture Halloween",
-          "seconds": 150,
+          "seconds": 155,
           "date": "October 2026",
           "credit": "Filmed and edited",
           "context": "October 2026",
           "blurb": "A People and Culture Halloween film, made for fun. It has not been posted anywhere else. I filmed and edited it.",
-          "poster": "posters/halloween.jpg",
-          "video": "videos/halloween.mp4"
+          "poster": "posters/halloween.jpg?v=20261208",
+          "video": "videos/halloween.mp4?v=20261208"
         },
         {
           "id": "hackathon",

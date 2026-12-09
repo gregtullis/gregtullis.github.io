@@ -1,4 +1,4 @@
-const catalog = await fetch("portfolio.json?v=20261206c").then((response) => {
+const catalog = await fetch("portfolio.json?v=20261208").then((response) => {
   if (!response.ok) throw new Error("catalog missing");
   return response.json();
 });
