@@ -25,6 +25,18 @@
       "intro": "Campus films. The credit on each card is the work I did.",
       "films": [
         {
+          "id": "marilyn-meyer",
+          "title": "A Place for You",
+          "seconds": 90,
+          "date": "December 15, 2026",
+          "credit": "Made for my supervisor",
+          "context": "Edit finished December 15, 2026",
+          "blurb": "Marilyn Meyer is the vice president of People and Culture at Utah Valley University. I made this film for my supervisor at work. I shot all of the B-roll and recorded the interview. My colleague Elisa Huh asked the questions. We chose those questions together. I finished the edit on December 15, 2026.",
+          "poster": "posters/marilyn-meyer.jpg?v=20261215",
+          "video": "videos/marilyn-meyer.mp4?v=20261215",
+          "featured": true
+        },
+        {
           "id": "working-parents",
           "title": "Working Parents Conference",
           "seconds": 71,
@@ -33,8 +45,7 @@
           "context": "November 2026",
           "blurb": "Made to play at the Working Parents Conference at Utah Valley University.",
           "poster": "posters/working-parents.jpg",
-          "video": "videos/working-parents.mp4",
-          "featured": true
+          "video": "videos/working-parents.mp4"
         },
         {
           "id": "mentorship",

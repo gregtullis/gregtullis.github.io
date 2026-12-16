@@ -1,4 +1,4 @@
-const catalog = await fetch("portfolio.json?v=20261208").then((response) => {
+const catalog = await fetch("portfolio.json?v=20261215").then((response) => {
   if (!response.ok) throw new Error("catalog missing");
   return response.json();
 });
@@ -42,6 +42,7 @@ feature.innerHTML = `
   <button class="feature" type="button" data-id="${esc(featured.id)}" aria-label="Play ${esc(featured.title)}">
     ${still(featured)}
     <p class="feature-meta">Featured · ${esc(featured.title)} · ${esc(metaLine(featured))}</p>
+    <p class="feature-blurb">${esc(featured.blurb)}</p>
   </button>`;
 
 document.querySelector("#sections").innerHTML = catalog.sections.map((section) => `
