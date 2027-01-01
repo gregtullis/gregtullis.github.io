@@ -3,9 +3,9 @@
   "role": "Editor and videographer",
   "location": "American Fork, Utah",
   "email": "tullisgregory@gmail.com",
-  "updated": "December 2026",
+  "updated": "December 31, 2026",
   "intro": "I shoot and finish long form and short form video for People and Culture at Utah Valley University.",
-  "coming": "New People and Culture films are finishing this week. I will add them here as soon as they are done.",
+  "coming": "The newest People and Culture interviews are on this page. They are also set to go on the university site after the holiday break.",
   "about": [
     "I am a videographer and editor in American Fork, Utah. I specialize in long form and short form. Since May 2026 I have shot and cut campus events, interviews, and website video for People and Culture at Utah Valley University.",
     "I finish in Premiere Pro, After Effects, Audition, and DaVinci Resolve, and I shoot on a Sony a7 II. I am a UVU student and started in cinematography. At Karl G. Maeser Preparatory School I was nominated as a Sterling Scholar in Computer Technology for filmmaking."
@@ -28,13 +28,46 @@
           "id": "marilyn-meyer",
           "title": "A Place for You",
           "seconds": 90,
-          "date": "December 15, 2026",
+          "date": "December 22, 2026",
           "credit": "Made for my supervisor",
-          "context": "Edit finished December 15, 2026",
-          "blurb": "Marilyn Meyer is the vice president of People and Culture at Utah Valley University. I made this film for my supervisor at work. I shot all of the B-roll and recorded the interview. My colleague Elisa Huh asked the questions. We chose those questions together. I finished the edit on December 15, 2026.",
-          "poster": "posters/marilyn-meyer.jpg?v=20261215",
-          "video": "videos/marilyn-meyer.mp4?v=20261215",
+          "context": "Newer edit finished December 22, 2026",
+          "blurb": "Marilyn Meyer is the vice president of People and Culture at Utah Valley University. I made this film for my supervisor at work. I shot all of the B-roll and recorded the interview. My colleague Elisa Huh asked the questions. We chose those questions together. I finished the newer edit on December 22, 2026.",
+          "poster": "posters/marilyn-meyer.jpg?v=20261231",
+          "video": "videos/marilyn-meyer.mp4?v=20261231",
           "featured": true
+        },
+        {
+          "id": "spencer-acuna",
+          "title": "Spencer Acuña",
+          "seconds": 116,
+          "date": "December 23, 2026",
+          "credit": "Shot, interviewed, and edited",
+          "context": "December 23, 2026",
+          "blurb": "Spencer Acuña is the annual giving coordinator at Utah Valley University. This is a People and Culture interview. I shot it, interviewed him, and edited it. Colleagues helped write the questions. It is set to go on the People and Culture website after the holiday break.",
+          "poster": "posters/spencer-acuna.jpg?v=20261231",
+          "video": "videos/spencer-acuna.mp4?v=20261231"
+        },
+        {
+          "id": "lynn-farley",
+          "title": "Dr. Lynn Farley",
+          "seconds": 103,
+          "date": "December 23, 2026",
+          "credit": "Shot, interviewed, and edited",
+          "context": "December 23, 2026",
+          "blurb": "A People and Culture interview with Dr. Lynn Farley. The film includes a UVU Global Scholar plaque recognizing her UNESCO work. I shot it, interviewed her, and edited it. Colleagues helped write the questions. It is set to go on the People and Culture website after the holiday break.",
+          "poster": "posters/lynn-farley.jpg?v=20261231",
+          "video": "videos/lynn-farley.mp4?v=20261231"
+        },
+        {
+          "id": "kim-michelle",
+          "title": "Kimberly Lanegan and Michelle Browning",
+          "seconds": 190,
+          "date": "December 23, 2026",
+          "credit": "Shot, interviewed, and edited",
+          "context": "December 23, 2026",
+          "blurb": "A People and Culture interview with Kimberly Lanegan, senior manager of the Collections Business Office, and Michelle Browning, a supervisor in that office. I shot it, interviewed them, and edited it. Colleagues helped write the questions. It is set to go on the People and Culture website after the holiday break.",
+          "poster": "posters/kim-michelle.jpg?v=20261231",
+          "video": "videos/kim-michelle.mp4?v=20261231"
         },
         {
           "id": "working-parents",
